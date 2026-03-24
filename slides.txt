@@ -1,0 +1,102 @@
+[center][font_size=120][/font_size]
+[center][font_size=120][/font_size]
+[center][font_size=120][/font_size]
+[center][font_size=120][b]CI/CD for Godot Projects[/b][/font_size]
+
+[font_size=64]by Bogay[/font_size][/center]
+
+---
+
+[font_size=96][b]What is CI/CD?[/b][/font_size]
+
+[ul]
+Continuous Integration / Continuous Delivery
+Build -> Test -> Deploy
+[i]Automatically[/i]
+[/ul]
+
+---
+
+[font_size=96][b]Why CI/CD?[/b][/font_size]
+
+[ul]
+Faster release
+Fail fast
+Reduce human error/effort
+[/ul]
+
+---
+
+[font_size=96][b]GitHub Actions[/b][/font_size]
+
+[ul]
+Use YAML to describe workflows
+Reuse actions from community
+[/ul]
+
+---
+
+[font_size=96][b]GitHub Actions[/b][/font_size]
+
+[ul]
+Test -> https://github.com/bitwes/Gut
+Lint / Format -> https://github.com/GDQuest/GDScript-formatter
+Deploy -> Artifacts / GitHub Pages
+[/ul]
+
+---
+
+[font_size=96][b]Cloudflare Workers[/b][/font_size]
+
+[ul]
+Pages in private GitHub repo need GitHub Pro
+Cloudflare is a good alternative for hosting websites
+Gain benefit of preview URLs
+Others like Firebase, Netlify, etc.
+[/ul]
+
+---
+
+[font_size=96][b]Cloudflare Workers[/b][/font_size]
+
+[ul]
+Cloudflare Workers has 25MB limit on file size
+We can delegate large files to Cloudflare R2
+I tried precompress but in vain
+[/ul]
+
+---
+
+[font_size=96][b]Publish to itch.io[/b][/font_size]
+
+[ul]
+We can use butler CLI to deploy games on itch.io
+[/ul]
+
+---
+
+[font_size=96][b]API Token[/b][/font_size]
+
+[ul]
+Cloudflare is scoped to zone
+itch.io does not support scopes
+Be careful to put token in projects when others can read secrets
+[/ul]
+
+---
+
+[font_size=96][b]What's Next?[/b][/font_size]
+
+[ul]
+Discord notification: Builtin webhook support
+Code scanning: SonarQube, CodeQL, Snyk, etc.
+Issue triage
+Integrate AI agents: e.g. Claude
+Run custom scripts: e.g. autoplay and recording
+[/ul]
+
+---
+
+[center][font_size=120][b]Thank You![/b][/font_size]
+
+[i]Questions?[/i][/center]
